@@ -10,6 +10,7 @@
 | SFC | 슈퍼 동키콩 | Super Donkey Kong (Japan) (Rev 1) | v1.0 |
 | SFC | 슈퍼 동키콩 2 딕시 & 디디 | Super Donkey Kong 2 - Dixie & Diddy (Japan) (Rev 1) | v1.0 |
 | GB | 슈퍼 동키콩 GB | Super Donkey Kong GB (Japan) (SGB Enhanced) | v1.0 |
+| GB | 동키콩 랜드 | Donkey Kong Land (Japan) (SGB Enhanced) | v1.0 |
 
 ## 적용 방법
 
