@@ -12,6 +12,7 @@
 | SFC | 슈퍼 동키콩 3 수수께끼의 크레미스 섬 | Super Donkey Kong 3 - Nazo no Krems Shima (Japan) (Rev 1) | v1.0 |
 | GB | 슈퍼 동키콩 GB | Super Donkey Kong GB (Japan) (SGB Enhanced) | v1.0 |
 | GB | 동키콩 랜드 | Donkey Kong Land (Japan) (SGB Enhanced) | v1.0 |
+| GBC | 동키콩 GB 딩키콩 & 딕시콩 | Donkey Kong GB - Dinky Kong & Dixie Kong (Japan) | v1.0 |
 
 ## 적용 방법
 
