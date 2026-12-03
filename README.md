@@ -8,10 +8,10 @@
 | 기종 | 게임 | 대상 롬 | 판 |
 |---|---|---|---|
 | SFC | 슈퍼 동키콩 | Super Donkey Kong (Japan) (Rev 1) | v1.0 |
-| SFC | 슈퍼 동키콩 2 딕시 & 디디 | Super Donkey Kong 2 - Dixie & Diddy (Japan) (Rev 1) | v1.0.1 |
+| SFC | 슈퍼 동키콩 2 딕시 & 디디 | Super Donkey Kong 2 - Dixie & Diddy (Japan) (Rev 1) | [v1.0.1](채널로그/SFC%20-%20슈퍼%20동키콩%202%20딕시%20%26%20디디.md) |
 | SFC | 슈퍼 동키콩 3 수수께끼의 크레미스 섬 | Super Donkey Kong 3 - Nazo no Krems Shima (Japan) (Rev 1) | v1.0 |
 | GB | 슈퍼 동키콩 GB | Super Donkey Kong GB (Japan) (SGB Enhanced) | v1.0 |
-| GB | 동키콩 랜드 | Donkey Kong Land (Japan) (SGB Enhanced) | v1.0.1 |
+| GB | 동키콩 랜드 | Donkey Kong Land (Japan) (SGB Enhanced) | [v1.0.1](채널로그/GB%20-%20동키콩%20랜드.md) |
 | GBC | 동키콩 GB 딩키콩 & 딕시콩 | Donkey Kong GB - Dinky Kong & Dixie Kong (Japan) | v1.0 |
 
 ## 적용 방법
