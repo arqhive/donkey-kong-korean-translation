@@ -14,6 +14,7 @@
 | GB | 동키콩 랜드 | Donkey Kong Land (Japan) (SGB Enhanced) | [v1.0.1](changelog/GB-Donkey%20Kong%20Land.md) |
 | GBC | 동키콩 GB 딩키콩 & 딕시콩 | Donkey Kong GB - Dinky Kong & Dixie Kong (Japan) | v1.0 |
 | GBC | 동키콩 2001 | Donkey Kong 2001 (Japan) | v1.0 |
+| N64 | 디디콩 레이싱 | Diddy Kong Racing (Japan) | v1.0 |
 
 ## 적용 방법
 
