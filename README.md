@@ -16,6 +16,7 @@
 | GBC | 동키콩 2001 | Donkey Kong 2001 (Japan) | v1.0 |
 | N64 | 디디콩 레이싱 | Diddy Kong Racing (Japan) | v1.0 |
 | N64 | 동키콩 64 | Donkey Kong 64 (Japan) | v1.0 |
+| GBA | 슈퍼 동키콩 | Super Donkey Kong (Japan) | v1.0 |
 
 ## 적용 방법
 
