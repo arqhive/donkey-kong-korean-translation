@@ -17,7 +17,7 @@
 | N64 | 디디콩 레이싱 | Diddy Kong Racing (Japan) | v1.0 |
 | N64 | 동키콩 64 | Donkey Kong 64 (Japan) | v1.0 |
 | GBA | 슈퍼 동키콩 | Super Donkey Kong (Japan) | v1.0 |
-| GBA | 슈퍼 동키콩 2 딕시 & 디디 | Super Donkey Kong 2 (Japan) | v1.0 |
+| GBA | 슈퍼 동키콩 2 | Super Donkey Kong 2 (Japan) | v1.0 |
 
 ## 적용 방법
 
