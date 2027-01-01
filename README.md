@@ -19,6 +19,7 @@
 | GBA | 슈퍼 동키콩 | Super Donkey Kong (Japan) | v1.0 |
 | GBA | 슈퍼 동키콩 2 | Super Donkey Kong 2 (Japan) | v1.0 |
 | GBA | 슈퍼 동키콩 3 | Super Donkey Kong 3 (Japan) | v1.0 |
+| GBA | 마리오 vs. 동키콩 | Mario vs. Donkey Kong (Japan) | v1.0 |
 
 ## 적용 방법
 
